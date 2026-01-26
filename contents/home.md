@@ -2,16 +2,17 @@
 
 
 
-I am currently a Postdoctoral Researcher at University of Cologne in the group of Prof. Alexander Drewitz.
+I am currently a Phd student at Peking University in the group of Prof. Jian Ding.
 
 #### Contact
 
-Email: axia1@uni-koeln.de
+Email: fenglin_huang@stu.pku.edu.cn
+
 
 #### Education
-PhD, Mathematics, Peking University, China, 2020—2025.\
-&nbsp;&nbsp;&nbsp;&nbsp; Under the supervision of Prof. Gang Tian, Prof. Jian Ding and Prof. Xinyi Li, .\
-B.S., Mathematics, Peking University, China, 2016—2020.
+%PhD, Mathematics, Peking University, China, 2020—2025.\
+%&nbsp;&nbsp;&nbsp;&nbsp; Under the supervision of Prof. Gang Tian, Prof. Jian Ding and Prof. Xinyi Li, .\
+B.S., Mathematics, Peking University, China, 2020—2024.
 
 #### Research Interests
 Probability Theory;Mathematical Physics;Lattice Models.
