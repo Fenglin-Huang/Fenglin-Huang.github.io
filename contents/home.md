@@ -13,5 +13,5 @@ Email: fenglin_huang@stu.pku.edu.cn
 B.S., Mathematics, Peking University, China, 2020—2024.
 
 #### Research Interests
-Probability Theory;Mathematical Physics;Lattice Models.
+Probability Theory; Mathematical Physics; Lattice Models.
 
