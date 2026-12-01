@@ -10,8 +10,8 @@ Email: fenglin_huang@stu.pku.edu.cn
 
 
 #### Education
-PhD, Mathematics, Peking University, China, 2020—2025.
-     Under the supervision of Prof. Gang Tian, Prof. Jian Ding and Prof. Xinyi Li.
+PhD, Mathematics, Peking University, China, 2024—present.
+     Under the supervision of Prof. Jian Ding.
 B.S., Mathematics, Peking University, China, 2020—2024.
 
 #### Research Interests
