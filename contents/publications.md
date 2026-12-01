@@ -15,7 +15,7 @@
 
 #### Published
 
-- Ding, J., Huang, F., <strong>Xia, A.</strong> (2026). A phase transition and critical phenomenon for the two-dimensional random field Ising model. *Journal of the European Mathematical Society*, published online first. [[Paper]](https://doi.org/10.4171/JEMS/1793)
+- Ding, J., <strong> Huang, F., </strong>Xia, A. (2026). A phase transition and critical phenomenon for the two-dimensional random field Ising model. *Journal of the European Mathematical Society*, published online first. [[Paper]](https://doi.org/10.4171/JEMS/1793)
 
 
 
