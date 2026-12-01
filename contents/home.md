@@ -2,7 +2,7 @@
 
 
 
-I am currently a Phd student at Peking University in the group of Prof. Jian Ding.
+I am currently a PhD student at Peking University in the group of Prof. Jian Ding.
 
 #### Contact
 
@@ -10,8 +10,8 @@ Email: fenglin_huang@stu.pku.edu.cn
 
 
 #### Education
-PhD, Mathematics, Peking University, China, 2024—present.
-     Under the supervision of Prof. Jian Ding.
+PhD, Mathematics, Peking University, China, 2024—present.<br>
+&nbsp;&nbsp;Under the supervision of Prof. Jian Ding.<br>
 B.S., Mathematics, Peking University, China, 2020—2024.
 
 #### Research Interests
