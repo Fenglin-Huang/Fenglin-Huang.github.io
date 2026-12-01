@@ -1,5 +1,9 @@
 #### Preprinted
 
+- Ding, J., <strong> Huang, F.,</strong> Yang, P., (2026). Exponential decay for the two-dimensional Heisenberg model.[[Arxiv]](https://arxiv.org/pdf/2611.04908) <strong>Under Review</strong>.
+
+- <strong> Huang, F.,</strong> Papon, L., Xia, A., (2026). Scaling limits of the single-curve interface and outermost loops in the planar random field Ising model.[[Arxiv]](https://arxiv.org/pdf/2606.13147) <strong>Under Review</strong>.
+
 - Hao, C, <strong> Huang, F.,</strong>  Xia, A., (2025). A phase transition for the two-dimensional random field Ising/FK-Ising model. [[Arxiv]](https://arxiv.org/abs/2503.16268) <strong>Under Review</strong>.
 
 
